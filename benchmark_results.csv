@@ -1,0 +1,31 @@
+dataset,algorithm,size,repeats,median_ms,growth_vs_previous_size,expected_complexity
+random,insertion_sort,100,5,0.162833,,O(n^2) worst case
+random,merge_sort,100,5,0.131958,,O(n log n)
+random,insertion_sort,1000,5,13.492916,82.86,O(n^2) worst case
+random,merge_sort,1000,5,1.220125,9.25,O(n log n)
+random,insertion_sort,10000,5,1306.396833,96.82,O(n^2) worst case
+random,merge_sort,10000,5,15.685917,12.86,O(n log n)
+sorted,insertion_sort,100,5,0.006459,,O(n)
+sorted,merge_sort,100,5,0.061333,,O(n log n)
+sorted,insertion_sort,1000,5,0.061292,9.49,O(n)
+sorted,merge_sort,1000,5,0.826542,13.48,O(n log n)
+sorted,insertion_sort,10000,5,0.670834,10.94,O(n)
+sorted,merge_sort,10000,5,9.416541,11.39,O(n log n)
+reverse,insertion_sort,100,5,0.230250,,O(n^2) worst case
+reverse,merge_sort,100,5,0.066791,,O(n log n)
+reverse,insertion_sort,1000,5,25.061166,108.84,O(n^2) worst case
+reverse,merge_sort,1000,5,0.780666,11.69,O(n log n)
+reverse,insertion_sort,10000,5,2528.623417,100.90,O(n^2) worst case
+reverse,merge_sort,10000,5,10.302792,13.20,O(n log n)
+nearly_sorted,insertion_sort,100,5,0.006375,,O(n)
+nearly_sorted,merge_sort,100,5,0.061667,,O(n log n)
+nearly_sorted,insertion_sort,1000,5,0.075083,11.78,O(n)
+nearly_sorted,merge_sort,1000,5,0.799208,12.96,O(n log n)
+nearly_sorted,insertion_sort,10000,5,0.664166,8.85,O(n)
+nearly_sorted,merge_sort,10000,5,9.573875,11.98,O(n log n)
+duplicates,insertion_sort,100,5,0.091584,,O(n^2) worst case
+duplicates,merge_sort,100,5,0.081083,,O(n log n)
+duplicates,insertion_sort,1000,5,9.891541,108.01,O(n^2) worst case
+duplicates,merge_sort,1000,5,1.084417,13.37,O(n log n)
+duplicates,insertion_sort,10000,5,1020.771834,103.20,O(n^2) worst case
+duplicates,merge_sort,10000,5,14.847625,13.69,O(n log n)

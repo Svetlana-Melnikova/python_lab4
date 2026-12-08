@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "algorithms-lab"
+version = "0.1.0"
+description = "Алгоритмический мини-пакет для лабораторной работы № 4"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9", "hypothesis>=6,<7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
